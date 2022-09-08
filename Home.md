@@ -4,4 +4,4 @@ Welcome to the nemo wiki!
 
 ## Index
 
-* [Getting Started](./Getting-Started.md)
+* [Getting Started](./Getting-Started)
