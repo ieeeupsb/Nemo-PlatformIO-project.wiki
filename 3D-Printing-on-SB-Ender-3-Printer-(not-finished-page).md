@@ -21,7 +21,7 @@ Starting with the printer turned off and with your gcode file in a sd card, you 
 
 * Clean the bed and nozzle
 * Pre-heat the printing bed
-* Calibrate printing bed's hight
+* Calibrate printing bed's height
 * Start your print
 
 ### Cleaning the bed and nozzle
@@ -35,7 +35,7 @@ Pre-heating the printing bed before calibrating it, is important because, during
 
 To do so, press the interface knob to enter the menu. There, go to "Control", and then "Bed Temperature" and set it to at a maximum 10°C below the printing temperature privously selected on the slicer.
 
-### Calibrate printing bed's hight
+### Calibrate printing bed's height
 > for this step you will need a bond paper stip (about 2.5x15 cm)
 
 **Be careful through the next steps as the bed will be very hot**
