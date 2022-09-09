@@ -15,7 +15,7 @@ Hardware:
 ## Branches
 
 * Documentation
-* Motion
+* ```motion```
 
 ## Firmmware (PlatformIO Project):
 Nemo's software is designed is a three layer pyramid structure, so that it maintains consistency over different microcontrollers and functioning modes.
