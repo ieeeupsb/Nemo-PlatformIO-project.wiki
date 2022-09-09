@@ -9,17 +9,18 @@ The maximum allowed voltage is 3*4.2 = 12.6V.
 The minimum voltage is 9V, but a safety margin must be maintained. Usually, the H-bridge motor driver will stop working correctly at voltages too far below 12V. When in doubt, always check with a multimeter or battery checker.
 
 # Charging the battery
-The battery must be charged with a proper balance charger. We are currently using an iMax B6 balance charger.
-1 - Place the wires in the main output holes of the charger. Always respect the color coding.
-2 - Connect the battery's 4-pin connector into the charger.
-3 - Place one alligator clip into the battery's XT-60 connection and make sure it is the correct one, properly color coded.
-4 - Secure the clip, and do not forget to use the protection around the metal contacts.
-5 - Repeat the process for the other clip, and make sure they do not come into contact at any time.
-6 - Plug the charger in and Select LIPO battery.
-7 - Select BALANCE CHARGE. Then, set the charging current to no more than 4.2A. Set the voltage to 11.1V(3S).
-8 - Hold the start button and confirm the charging if R and S match.
-9 - ALWAYS be present while the battery is charging. DO NOT leave it unattended. DO NOT charge over 12.6V.
-When in doubt, refer to the charger's manual.~
+The battery must be charged with a proper balance charger. We are currently using an iMax B6 balance charger.<br>
+1 - Place the wires in the main output holes of the charger. Always respect the color coding.<br>
+2 - Connect the battery's 4-pin connector into the charger.<br>
+3 - Place one alligator clip into the battery's XT-60 connection and make sure it is the correct one, properly color coded.<br>
+4 - Secure the clip, and do not forget to use the protection around the metal contacts.<br>
+5 - Repeat the process for the other clip, and make sure they do not come into contact at any time.<br>
+6 - Plug the charger in and Select LIPO battery.<br>
+7 - Select BALANCE CHARGE. Then, set the charging current to no more than 4.2A. Set the voltage to 11.1V(3S).<br>
+8 - Hold the start button and confirm the charging if R and S match.<br>
+9 - ALWAYS be present while the battery is charging. DO NOT leave it unattended. DO NOT charge over 12.6V.<br>
+When in doubt, refer to the charger's manual.<br>
+This video contains more useful information about charging LiPos: https://www.youtube.com/watch?v=-cIsV4tqimc&ab_channel=CrazyHobbies<br>
 
 # Storing the battery
 TBC...
