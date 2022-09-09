@@ -19,10 +19,21 @@ There must be caution at its use and proximity:
 
 Starting with the printer turned off and with your gcode file in a sd card, you will have to do these first steps:
 
+* Clean the bed and nozzle
 * Pre-heat the printing bed
 * Calibrate printing bed's hight
 * Start your print
 
+### Cleaning the bed and nozzle
+With a paper towel and the printer **turned off** with its **bed cold** dust off any particulates.
+> If a glass bed is in use ask for help for anyone who is responssible for the printer (the cleaning method may change if glue-like substances were used)
+
+With the printer's **nozzle cold** check by eye if the fillament doesn't go further then the nozzle. it must be at least flush with it or even behind the nozzle. If it is not, then with the blue handled nippers cut off the excess material. If you are **sure the nozzle is cold** then you might use your fingers to get it off
+
 ### Pre-heat the printing bed
+Pre-heating the printing bed before calibrating it is important because, during heating, thermal expansion may change or reduce the efficacy of the calibration.
+
+To do so press the interface knob to enter the menu. There, go to control>bed_temperature and then set it to at a maximum of 10°C below the printing temperature privously selected on the slicer
+
 ### Calibrate printing bed's hight
 ### Start your print
