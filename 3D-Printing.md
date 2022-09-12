@@ -3,7 +3,7 @@
 # The printer
 SB's printer is a Creality Ender 3 3D Printer. It uses a Fused Deposition Modeling (FDM) method to build up your part.
 
-More info can be found at: https://www.creality.com/products/ender-3-3d-printer?scm=spz.search&ssp=spz&spm=..search.search_1.10
+More info can be found [here](https://www.creality.com/products/ender-3-3d-printer?scm=spz.search&ssp=spz&spm=..search.search_1.10)
 
 ***
 # **Caution!**
