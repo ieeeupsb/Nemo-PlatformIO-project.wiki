@@ -4,12 +4,12 @@ TODO: create another README for the physical configurations and connections of t
 
 ## How to contribute to the PIO project with VS Code:
 * First check the main project README.md file.
-* Open nemo/nemo_pio folder in VS Code.
+* Open nemo/pio_project folder in VS Code.
 * Do not modify `main.cpp`, use `main_test.cpp` instead for testing.
 * Use `platformio.ini` for mode configuration ([more about .ini file](###-.ini-file))
-* Use proper documentation ([more about documentation](###-.documentation))
+* Use proper documentation ([more about documentation in VS Code wiki page](###-.vs-code))
 * Use code auto-format (enabled in this VS Code project workspace)
-* Use TODO Tree extension properly ([more about TODO Tree](###-.todo-tree))
+* Use TODO Tree extension properly ([more about TODO Tree in VS Code wiki page](###-.todo-tree))
 
 FIXME update this
 ### .ini file
