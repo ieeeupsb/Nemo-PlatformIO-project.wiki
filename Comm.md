@@ -4,4 +4,4 @@ Receber uma string com um código por UDP
 
 Fazer conexão entre o PC e o robo
 
-Check all channels -> choose least used channel
+Get all Available AP's -> Check all channels WiFi.channel(ap_name) for every available AP -> choose least used channel for AP. Do this every time RSSI is low.
