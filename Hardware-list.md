@@ -3,7 +3,7 @@
 ## To Buy:
 
 ## Bought:
-*IMU
+* IMU
 
 ## On robot:
-*Driver L298N
+* Driver L298N
