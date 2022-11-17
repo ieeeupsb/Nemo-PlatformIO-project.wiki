@@ -1,2 +1,9 @@
-IMU
-driver l298n *
+# Hardware List:
+
+## To Buy:
+
+## Bought:
+*IMU
+
+## On robot:
+*Driver L298N
