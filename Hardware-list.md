@@ -4,6 +4,7 @@
 
 ## Bought:
 * IMU
+* LCD
 
 ## On robot:
 * Arduino Portenta
