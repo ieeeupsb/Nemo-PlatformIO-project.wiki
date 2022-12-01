@@ -3,9 +3,10 @@
 ## To Buy:
 
 ## Bought:
-* IMU
+* IMU (ask Miguel)
 * LCD
-* Ultrasonic Sensor HC-SR04
+* Ultrasonic Sensor HC-SR04 (not used in current version)
+* Camara (Vinicius)
 
 ## On robot:
 * Arduino Portenta H7
