@@ -11,4 +11,4 @@
 * Arduino Portenta H7
 * Driver L298N
 * Two 12V DC Motors with encoders (encoders have two poles)
-* LiPo battery (11.1V 4200mh)
+* LiPo battery (3-cell 11.1V 4200mAh)
