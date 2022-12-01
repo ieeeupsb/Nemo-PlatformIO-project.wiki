@@ -5,10 +5,10 @@
 ## Bought:
 * IMU
 * LCD
+* Ultrasonic Sensor HC-SR04
 
 ## On robot:
-* Arduino Portenta
+* Arduino Portenta H7
 * Driver L298N
 * Two 12V DC Motors with encoders (encoders have two poles)
-* Ultrasonic Sensor HC-SR04
-* LiPo battery (specs ??)
+* LiPo battery (11.1V 4200mh)
