@@ -12,16 +12,20 @@ Data de início: 11/1/2022
 ### Objetivo: robo seguir os marcador mais proximo que encontra encontra.
 
 ### Planning
+MCU:
 - Resolver problemas com a leitura da velocidade
 - Concluir método de controlo dos motores.
 - Criar algoritmo de movimentação com duas rodas que faz o robo andar distâncias e girar sobre si mesmo
 
+RPi:
 - Concluir algoritmo para estimar posições dos marcadores
 - Concluir implementação da comunicação entre o PC e MCU.
 - Gerar lista de instruções para o robo seguir os marcador mais proximo que encontra encontra.
 
+Chassi:
 - Comprar mais PLA preto e imprimir primeira versão do Chassi.
 
+Eletrónica
 - Trocar o driver de potência e concluir eletrónica para os motores e Raspberry Pi na breadboard.
 
 
