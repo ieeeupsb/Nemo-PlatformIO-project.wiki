@@ -29,4 +29,4 @@ Eletrónica
 - Trocar o driver de potência e concluir eletrónica para os motores e Raspberry Pi na breadboard.
 
 
-Data de término: 19/01/2022
+Data de término: 18/01/2022
