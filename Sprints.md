@@ -11,7 +11,8 @@ Data de início: 19/1/2022
 - A eletrônica tem problemas. O driver de potência foi trocado, mas precisamos de tornar as ligações mais seguras e verificar se os encoders estão funcionando corretamente.
 
 ## Objetivo: Robo seguir os marcador mais próximo que encontra.
-Planning
+
+## Planning
 
 MCU:
 
